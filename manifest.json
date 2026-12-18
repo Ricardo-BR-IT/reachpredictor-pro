@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0",
+  "slug": "reachpredictor-pro",
+  "name": "ReachPredictor Pro",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Organic Reach & Engagement Forecast",
+  "pitch_summary": "Predict your post’s reach and engagement in 10 seconds, saving you hours of guesswork and boosting your content strategy.",
+  "price_display": "$29/mo",
+  "actions": [
+    "simulate_reach",
+    "get_daily_report",
+    "upgrade_plan"
+  ],
+  "sample_payload": {
+    "post_text": "Just launched our new product!",
+    "audience_size": 50000,
+    "platform": "instagram",
+    "hashtag_count": 5,
+    "post_type": "image",
+    "engagement_goal": "likes"
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/reachpredictor-pro/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Get your post’s reach in 10 seconds—no login required!",
+  "aha_metric_label": "Estimated Reach",
+  "free_tier_limit": "3 simulations per day",
+  "paywall_trigger": "After 3 simulations, upgrade to unlock unlimited forecasts",
+  "pricing_anchor_roi": "For $29/mo, save 5 hours of manual research and potentially increase engagement by 15%",
+  "faq_items": [
+    {
+      "question": "How does ReachPredictor Pro estimate reach?",
+      "answer": "It uses a proprietary algorithm that factors in audience size, post type, hashtag usage, and historical engagement data from public posts to generate a realistic reach forecast."
+    },
+    {
+      "question": "Is my data safe?",
+      "answer": "No personal data is stored. All inputs are processed in real‑time and discarded after the simulation."
+    },
+    {
+      "question": "Can I share my results on WhatsApp?",
+      "answer": "Yes, the result card includes a one‑click share button that sends a concise reach summary to your WhatsApp contacts."
+    }
+  ],
+  "seo_keywords": [
+    "estimate Facebook reach",
+    "predict Instagram engagement",
+    "social media reach calculator",
+    "free reach forecast",
+    "Meta reach estimator"
+  ],
+  "whatsapp_share_text": "Check out how many people your next post could reach in just 10 seconds! Try ReachPredictor Pro now: https://reachpredictor.pro",
+  "critic_score": 83,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 16,
+    "instant_aha_no_friction": 18,
+    "organic_seo_whatsapp_viral": 17,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
